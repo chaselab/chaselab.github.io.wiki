@@ -24,4 +24,6 @@ Follow the instructions [here](https://docs.github.com/en/pages/setting-up-a-git
 
 - [Github Pages](https://pages.github.com/): hosts/runs your repo as a website
 - [jekyll](https://jekyllrb.com/): the thing that that builds your github repo into a website (useful in general for making static websites--i.e., a website with fixed content)
+- [Liquid](https://github.com/Shopify/liquid/wiki/Liquid-for-Designers): used for building webpages programmatically--e.g., compare the source for `papers.html` to the [output](https://chaselab.github.io/papers.html); useful when combined with yaml (see below)
 - [yaml](https://en.wikipedia.org/wiki/YAML): for writing human-readable-but-machine-friendly data; very useful for avoiding copy-pasting when generating web pages (e.g., see `_data')!
+- [Sass](https://sass-lang.com/): basically just CSS but with variables; see `_sass/_papers.scss' (n.b. jekyll converts `.scss` files into `.css`, so you should only have to write the `.scss`)
