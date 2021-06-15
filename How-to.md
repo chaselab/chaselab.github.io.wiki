@@ -18,5 +18,10 @@
 
 # Setting up a local server
 
-TBD.
+Follow the instructions [here](https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/testing-your-github-pages-site-locally-with-jekyll). Warning: This may be painful.
 
+# Components that make it work (in case you get stuck and are looking for google-able keywords)
+
+- [Github Pages](https://pages.github.com/): hosts/runs your repo as a website
+- [jekyll](https://jekyllrb.com/): the thing that that builds your github repo into a website (useful in general for making static websites--i.e., a website with fixed content)
+- [yaml](https://en.wikipedia.org/wiki/YAML): for writing human-readable-but-machine-friendly data; very useful for avoiding copy-pasting when generating web pages (e.g., see `_data')!
