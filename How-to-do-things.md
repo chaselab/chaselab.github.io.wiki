@@ -5,7 +5,7 @@
 
 # Editing the website
 
-- Make sure you are a member of the Chase Lab github group.
+- Make sure you are a member of the [Chase Lab](https://github.com/chaselab) github group.
 - Option #1 (for simple text-based changes): edit in browser
     - Commit a change to this repo in the browser by editing the appropriate file (e.g., add a news item by editing the file `_data/news.yml`)
 - Option #2 (for more substantial changes): run a local server
@@ -27,3 +27,5 @@ Follow the instructions [here](https://docs.github.com/en/pages/setting-up-a-git
 - [Liquid](https://github.com/Shopify/liquid/wiki/Liquid-for-Designers): used for building webpages programmatically--e.g., compare the source for `papers.html` to the [output](https://chaselab.github.io/papers.html); useful when combined with yaml (see below)
 - [yaml](https://en.wikipedia.org/wiki/YAML): for writing human-readable-but-machine-friendly data; very useful for avoiding copy-pasting when generating web pages (e.g., see `_data')!
 - [Sass](https://sass-lang.com/): basically just CSS but with variables; see `_sass/_papers.scss' (n.b. jekyll converts `.scss` files into `.css`, so you should only have to write the `.scss`)
+- [Ruby/Bundler/gem/etc.](https://jekyllrb.com/docs/ruby-101/): tldr is that Jekyll is a package (aka "gem") written in Ruby, and Bundler is a gem that installs all the other gems your website needs
+
