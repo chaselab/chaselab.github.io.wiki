@@ -16,7 +16,11 @@
     - Make sure the website looks how you want by browsing on the local server (e.g., at http://127.0.0.1:4000 or wherever jekyll tells you it is)
     - For debugging, it's helpful to use your browser's web developer tools (by right-clicking and choosing "Inspect")
     - Once you're satisfied, commit/push your changes
+
+Notes:
 - In both cases, it may take a while for your edits to be "live" (i.e., visible at https://chaselab.github.io)
+- All images, pdfs, .js, etc., should go in the `static` dir.
+- Make sure to compress images/pdfs beforehand! Otherwise things will load slowly. Images should be compressed _and_ resized to the size they will be displayed. For example, if you have a 4000 x 4000 pixel image, but it's only going to be displayed as 800 x 800, resize the image to 800 x 800.
 
 # Setting up a local server
 
