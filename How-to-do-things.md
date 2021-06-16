@@ -5,7 +5,8 @@
 
 # Editing the website
 
-- First, make sure you are a member of the [Chase Lab](https://github.com/chaselab) github group.
+First, make sure you are a member of the [Chase Lab](https://github.com/chaselab) github group. Then for editing you have two choices:
+
 - Option #1: edit data in browser (good option for easy data changes)
     - Commit a change to this repo in the browser by editing the appropriate file in `_data/*.yml`
     - Examples: Adding a news item (`_data/news.yml`), a new lab member (`_data/people.yml`), or a new paper (`_data/papers.yml`)
