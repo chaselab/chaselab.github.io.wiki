@@ -12,7 +12,7 @@
 - Option #2: run a local server (best choice for changing styling/functionality/etc.)
     - Clone/pull this repo to your local computer
     - Edit whatever files you want to change (i.e., edit your local copy)
-    - Run `bundle exec jekyll serve` in a command line, then 
+    - Run `bundle exec jekyll serve` in a command line (see "Setting up a local server" section below)
     - Make sure the website looks how you want by browsing on the local server (e.g., at http://127.0.0.1:4000 or wherever jekyll tells you it is)
     - Commit/push your changes
 - In both cases, it may take a while for your edits to be "live" (i.e., visible at https://chaselab.github.io)
